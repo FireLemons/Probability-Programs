@@ -62,4 +62,4 @@ if not(len(args) >= 3 and (args[2] == "m" or args[2] == "mute")):
     print(results)
     print()
 
-print("The proportion in n tosses is ", random_coin_toss_count, " is ", headsCount / random_coin_toss_count)
+print("The proportion in", random_coin_toss_count, "tosses is ", headsCount / random_coin_toss_count)
